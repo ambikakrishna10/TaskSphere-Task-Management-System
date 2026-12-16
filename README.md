@@ -85,29 +85,7 @@ flowchart TD
     N --> H
     H --> O[Logout]
     O --> P([End])
-```
-
-## ⚙️ Installation and Setup
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/ambikakrishna10/TaskSphere-Task-Management-System.git
-   ```
-
-2. Import the project into Eclipse IDE.
-
-3. Create a MySQL database.
-
-4. Execute the SQL script provided in the `database` folder.
-
-5. Configure the database connection details in the project.
-
-6. Configure Apache Tomcat 11.0.4 in Eclipse.
-
-7. Run the project on the Tomcat server.
-
-8. Open the application in your browser and register a new account.
+``` 
 
 ## 🎯 Learning Outcomes
 
